@@ -1,0 +1,46 @@
+QM/MM ASM string
+&cntrl
+  imin      = 0,        ! molecular dynamics (no minimization)
+  ntf       = 1,        ! all bonded interactions are computed (needed with ntc = 1)
+  ntc       = 1,        ! no SHAKE: X-H bonds must be free to break (proton transfers)
+  temp0     = 300.0,    ! target temperature (K)
+  tempi     = 300.0,    ! initial temperature (K): velocities assigned at random
+  ntt       = 3,        ! Langevin thermostat
+  ntx       = 1,        ! read coordinates only (no velocities) from the -c file
+  ntb       = 1,        ! periodic boundary conditions at constant volume
+  cut       = 10.0,     ! non-bonded cutoff (Angstrom)
+  dx0       = 0.001,    ! initial step of a minimization (not used in MD)
+  gamma_ln  = 5.0,      ! Langevin collision frequency (ps^-1)
+  nstlim    = 2000000,  ! maximum number of steps; the run is stopped by hand
+  dt        = 0.001,    ! time step (ps) = 1 fs
+  ntpr      = 100,      ! energies written to mdout/mdinfo every 100 steps
+  ntwx      = 100,      ! coordinates written to the trajectory every 100 steps
+  ntwr      = 100,      ! restart file written every 100 steps
+  ntxo      = 1,        ! ASCII (formatted) restart file
+  ifqnt     = 1,        ! QM/MM calculation (&qmmm namelist)
+  nmropt    = 1,        ! read the restraints of the DISANG file
+  asm       = 1,        ! Adaptive String Method (&asm namelist)
+  ig        = XXXXX     ! random seed, replaced by in.sh
+/
+&qmmm
+  qmmask    = '@479-494, 501-508, 1893-1901, 4548-4565, 4598-4615, 7074-7117, 53451-53453, 7542-7550',  ! QM atoms
+  qmcharge  = 0,          ! total charge of the QM region
+  qmshake   = 0,          ! no SHAKE on QM atoms
+  qm_theory = 'DFTB3',    ! QM method
+  dftb_slko_path = '/path/to/dftb3_par_OPhyd',  ! folder with the 3OB-OPhyd parameter files
+  qm_ewald  = 1,          ! long-range QM/MM electrostatics with Ewald summation
+  qm_pme    = 1,          ! ... computed with PME
+  writepdb  = 1,          ! write the QM region to qmmm_region.pdb at the start
+  qmcut     = 10.0        ! cutoff of the QM/MM electrostatic interactions (Angstrom)
+/
+&asm
+  dir               = 'results',  ! folder where all ASM output is written
+  CV_file           = 'CVs',      ! definition of the collective variables
+  guess_file        = 'guess',    ! initial guess of the path
+  fix_ends          = .true.,     ! the end nodes stay at the first and last points of the guess
+  preparation_steps = 2000,       ! steps to pull each node to its position on the guess
+  z_bias            = .true.,     ! keep the restraint on the distance from the path in the PMF stage
+  dump_pathCV_def   = .true.,     ! write the path-CV definition (pathCV.def) when the string is stopped
+/
+&wt type='END' /
+DISANG=restr

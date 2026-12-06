@@ -1,0 +1,46 @@
+QM/MM ASM string
+&cntrl
+  imin      = 0,        ! molecular dynamics
+  ntf       = 1,        ! all bonded interactions computed (no SHAKE)
+  ntc       = 1,        ! no SHAKE: X-H bonds must be free to break
+  temp0     = 300.0,    ! target temperature (K)
+  tempi     = 300.0,    ! initial temperature (K)
+  ntt       = 3,        ! Langevin thermostat
+  ntx       = 1,        ! read coordinates only from the -c file
+  ntb       = 1,        ! constant volume PBC
+  cut       = 10.0,     ! non-bonded cutoff (A)
+  dx0       = 0.001,    ! initial minimization step (unused in MD)
+  gamma_ln  = 5.0,      ! Langevin collision frequency (1/ps)
+  nstlim    = 2000000,  ! max steps; the run is stopped by hand / walltime
+  dt        = 0.001,    ! 1 fs
+  ntpr      = 100,      ! energies every 100 steps
+  ntwx      = 100,      ! coordinates every 100 steps
+  ntwr      = 100,      ! restart every 100 steps
+  ntxo      = 1,        ! ASCII restart
+  ifqnt     = 1,        ! QM/MM
+  nmropt    = 1,        ! restraints from DISANG (Mg2+ coordination walls)
+  asm       = 1,        ! Adaptive String Method
+  ig        = 5033     ! random seed, set by in.sh
+/
+&qmmm
+  qmmask    = '@479-494, 501-508, 1893-1901, 4548-4565, 4598-4615, 7074-7117, 53451-53453, 7542-7550',
+  qmcharge  = 0,
+  qmshake   = 0,
+  qm_theory = 'DFTB3',
+  dftb_slko_path = '/path/to/dftb3_par_OPhyd',
+  qm_ewald  = 1,
+  qm_pme    = 1,
+  writepdb  = 1,
+  qmcut     = 10.0
+/
+&asm
+  dir               = 'results',
+  CV_file           = 'CVs',
+  guess_file        = 'guess',
+  fix_ends          = .true.,
+  preparation_steps = 2000,
+  z_bias            = .true.,
+  dump_pathCV_def   = .true.,     ! write results/pathCV.def after string convergence (Amber24 default, set explicitly)
+/
+&wt type='END' /
+DISANG=restr

@@ -1,0 +1,25 @@
+
+ NSTEP =   100000   TIME(PS) =     100.000  TEMP(K) =   300.93  PRESS =     0.0
+ Etot   =   -221727.0556  EKtot   =     79339.6605  EPtot      =   -301066.7161
+ BOND   =     53525.1250  ANGLE   =      3679.9104  DIHED      =      5756.6796
+ 1-4 NB =      1671.9044  1-4 EEL =     15131.6467  VDWAALS    =     51007.0534
+ EELEC  =   -418767.8720  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ DFTBESCF=   -13071.7240
+ Ewald error estimate:   0.7010E-02
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.000
+===============================================================================
+ ------------------------------------------------------------------------------
+| Current Timing Info
+| -------------------
+| Total steps:   2000000 | Completed:    100000 (  5.0%) | Remaining:   1900000
+|
+| Average timings for last     100 steps:
+|     Elapsed(s) =     251.46 Per Step(ms) =    2514.63
+|         ns/day =       0.03   seconds/ns = 2514633.94
+|
+| Average timings for all steps:
+|     Elapsed(s) =  251558.34 Per Step(ms) =    2515.58
+|         ns/day =       0.03   seconds/ns = 2515583.37
+|
+| Estimated time remaining:    1327.7 hours.
+ ------------------------------------------------------------------------------

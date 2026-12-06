@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite the article below."
+title: "ASM tutorial with Amber 24: ATP hydrolysis in the Zika virus NS3 helicase (DFTB3/MM)"
+type: dataset
+authors:
+  - family-names: "García-Martínez"
+    given-names: "Adrián"
+    affiliation: "Departamento de Química Física, Universitat de València"
+repository-code: "https://github.com/adrian55garcia/ASM-tutorial-amber24"
+license: MIT
+keywords:
+  - adaptive string method
+  - QM/MM
+  - DFTB3
+  - ATP hydrolysis
+  - Zika virus
+  - NS3 helicase
+  - Amber
+preferred-citation:
+  type: article
+  title: "Tuning the ZIKV NS3 Helicase Motor Activity through Magnesium Coordination and RNA-Driven Allostery"
+  authors:
+    - family-names: "García-Martínez"
+      given-names: "Adrián"
+    - family-names: "Ruiz-Pernía"
+      given-names: "J. Javier"
+    - family-names: "Tuñón"
+      given-names: "Iñaki"
+  journal: "Journal of the American Chemical Society"
+  year: 2026
+  volume: 148
+  start: 37154
+  end: 37166
+  doi: "10.1021/jacs.6c11584"

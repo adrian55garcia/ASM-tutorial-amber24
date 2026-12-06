@@ -1,0 +1,38 @@
+7
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 1900, 53453     !GLU118:OE2-WAT:H1
+$END
+
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 53453, 53451     !WAT:H1-WAT:O
+$END
+
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 53451, 7075     !WAT:O-ATP460:PG
+box = 1.0, 3.5
+$END
+
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 7075, 7078     !ATP460:PG-ATP460:O3B
+$END
+ 
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 7117, 7077    !MG-ATP460:01G
+$END
+
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 53453, 7077    !WAT:H1-ATP460:01G
+$END
+
+$COLVAR
+COLVAR_type = "PPLANE"
+atoms = 7075, 7074, 7076, 7077   !Phosphate inversion
+$END
+
+ 
