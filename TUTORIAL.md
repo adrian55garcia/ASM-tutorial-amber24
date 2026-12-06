@@ -226,7 +226,7 @@ $END
 
 <p align="center"><img src="figures/cv_scheme_2d.png" width="640"></p>
 
-**Figure 3.** The same CVs as a 2D scheme (O<sub>1</sub> = O3G, the γ-oxygen bound to Mg²⁺). *From the ASM workshop presentation; the colours differ from Figure 2.*
+**Figure 3.** The same CVs as a 2D scheme (O<sub>1</sub> = O3G, the γ-oxygen bound to Mg²⁺).
 
 ### 3.4 The initial guess (`setup/guess`)
 
