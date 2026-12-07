@@ -11,6 +11,10 @@ The system is the one studied at the B3LYP-D3/MM level in:
 <p align="center"><img src="figures/cv_definition.png" width="820"></p>
 <p align="center"><img src="figures/cvs_along_path.png" width="620"></p>
 
+https://github.com/user-attachments/assets/4f832a35-6bbf-4d09-8a65-72f500f458bc
+
+**Movie.** ATP hydrolysis in the active site of ZIKV NS3h (DFTB3/MM): Pγ–Oβγ cleavage, nucleophilic attack of the water, and proton transfers through Glu286. [Download](figures/ATP_hydrolysis.mp4)
+
 ## At a glance
 
 | | |
