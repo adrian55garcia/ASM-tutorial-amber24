@@ -57,7 +57,7 @@ NS3h is the helicase domain of the Zika virus NS3 protein. It unwinds the double
 
 <p align="center"><img src="figures/system_overview.png" width="560"></p>
 
-**Figure 1.** ZIKV NS3 helicase with ssRNA and ATP. The three subdomains are labelled 1–3. ATP sits between the RecA-like domains 1 and 2, about 19 Å from the ssRNA. *Image from the ASM workshop presentation (February 2026).*
+**Figure 1.** ZIKV NS3 helicase with ssRNA and ATP. The three subdomains are labelled 1–3. ATP sits between the RecA-like domains 1 and 2, about 19 Å from the ssRNA.
 
 ATP hydrolysis in NS3h is stimulated by RNA (about 2.5-fold in ZIKV). In the paper we showed that ssRNA binding restricts the active site to a "closed", catalytically competent conformation. The model used here is the AlphaFold3-predicted ternary complex (NS3h + ssRNA + ATP·Mg²⁺), with canonical β,γ-coordination of Mg²⁺, equilibrated with classical MD:
 
@@ -226,7 +226,7 @@ $END
 
 <p align="center"><img src="figures/cv_scheme_2d.png" width="640"></p>
 
-**Figure 3.** The same CVs as a 2D scheme (O<sub>1</sub> = O3G, the γ-oxygen bound to Mg²⁺). *From the ASM workshop presentation; the colours differ from Figure 2.*
+**Figure 3.** The same CVs as a 2D scheme (O<sub>1</sub> = O3G, the γ-oxygen bound to Mg²⁺).
 
 ### 3.4 The initial guess (`setup/guess`)
 
